@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "wikipedia": {
+      "command": "python",
+      "args": [
+        "-m", 
+        "src.wikipedia_mcp_server"
+      ],
+      "cwd": "/Users/ishita/wiki-mcp2"
+    }
+  }
+} 
